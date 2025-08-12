@@ -1,0 +1,7 @@
+{
+  "name": "Tether USD",
+  "symbol": "USDT.",
+  "decimals": 6,
+  "description": "USD-pegged stablecoin for payments",
+  "image": "https://i.postimg.cc/ZKQB19tL/Usdt-1.png"
+}
